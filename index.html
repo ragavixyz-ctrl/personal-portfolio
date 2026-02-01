@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Personal Portfolio — Ragavi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#home">Ragavi</a>
+      <nav class="nav" id="main-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero animate">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="name">Ragavi</span></h1>
+          <p class="tagline">Front-end Developer • React • UI/UX</p>
+          <p class="muted">ragavixyz@gmail.com</p>
+          <div class="hero-cta">
+            <a class="btn download-resume" href="CV Resume Ragavi  ...............pdf"
+             download="Ragavi_Resume.pdf"
+              target="_blank"
+               rel="noopener"
+               aria-label="Download Ragavi's resume(pdf)">Download Resume</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="portfolio picture.jpeg" alt="Ragavi profile picture" />
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section about animate">
+  <div class="container">
+    <h2>About Me</h2>
+    <p><strong>Ragavi</strong> — I am a passionate and curious college student from Chennai studying <em>B.Sc. Computer Science</em> at Ethiraj College for Women. I enjoy designing creative websites, building AI-powered tools, and working on innovative projects that connect technology and creativity. I completed a Python course on Kaggle and have several web and AI projects on GitHub.</p>
+
+    <div class="about-grid">
+
+      <div class="accordion">
+        <button class="accordion-toggle">Education</button>
+        <div class="accordion-panel">
+          <h4>Ethiraj College for Women, Chennai</h4>
+          <p><strong>B.Sc - Computer Science</strong> (2025 — 2028) — Ongoing</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button class="accordion-toggle">Experience</button>
+        <div class="accordion-panel">
+          <p><strong>Founder — DreamNex</strong> (2025 — present): Led AI-powered e-commerce product efforts and managed contributors on web & AI projects.</p>
+        </div>
+      </div>
+
+      <div class="accordion">
+        <button class="accordion-toggle">Skills</button>
+        <div class="accordion-panel">
+          <p>HTML5, CSS3, JavaScript, React, Node.js, Python, UI/UX, Git, Figma — focus on responsive and accessible interfaces.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  
+
+    <section id="projects" class="section projects animate">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-filters" id="projectFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="ui">UI/UX</button>
+          <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+          <button class="filter-btn" data-filter="data">Data Viz</button>
+        </div>
+        <p class="muted">A selection of projects to showcase skills and work.</p>
+        <div class="project-grid" id="projectGrid">
+
+          <article class="project-card" data-theme="frontend" data-tech="HTML, CSS, JavaScript" data-title="Project One" data-desc="A sample project built with HTML, CSS and JavaScript.">
+            <span class="project-badge">Frontend</span>
+            <img src="project 1.png" alt="Project One" />
+            <h3>Project One</h3>
+            <p class="project-desc muted">A small interactive website demonstrating layout and DOM manipulation.</p>
+            <p class="muted">HTML • CSS • JavaScript</p>
+            <div class="project-tags"><span class="tag">Frontend</span><span class="tag">HTML</span></div>
+            <button class="btn sm open-project">View</button>
+          </article>
+
+          <article class="project-card" data-theme="fullstack" data-tech="React, Node, APIs" data-title="Project Two" data-desc="A second project featuring responsive grid and interactivity.">
+            <span class="project-badge">Fullstack</span>
+            <img src="project 2.png" alt="Project Two" />
+            <h3>Project Two</h3>
+            <p class="project-desc muted">A full-stack demo connecting a React frontend to APIs.</p>
+            <p class="muted">React • APIs</p>
+            <div class="project-tags"><span class="tag">Fullstack</span><span class="tag">APIs</span></div>
+            <button class="btn sm open-project">View</button>
+          </article>
+
+          <article class="project-card" data-theme="ui" data-tech="Components, Accessibility" data-title="Project Three" data-desc="An interactive UI component library demo.">
+            <span class="project-badge">UI/UX</span>
+            <img src="project 3.png" alt="Project Three" />
+            <h3>Project Three</h3>
+            <p class="project-desc muted">A component library prototype focused on accessibility and reusability.</p>
+            <p class="muted">Components • Accessibility</p>
+            <div class="project-tags"><span class="tag">UI/UX</span><span class="tag">Components</span></div>
+            <button class="btn sm open-project">View</button>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Project modal -->
+      <div class="modal" id="projectModal" aria-hidden="true">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <button class="modal-close" id="modalClose">×</button>
+          <h3 id="modalTitle">Project Title</h3>
+          <p class="muted"><strong>Theme:</strong> <span id="modalTheme"></span> • <strong>Tech:</strong> <span id="modalTech"></span></p>
+          <p id="modalDesc">Project description goes here.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <section id="contact" class="section contact animate">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Have a question or want to work together? Send a message.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <label>
+              Name
+              <input type="text" name="name" id="name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label class="full">
+              Subject
+              <input type="text" name="subject" id="subject" placeholder="Project inquiry, collaboration, or feedback" required />
+              <small class="muted">e.g., Project inquiry, Collaboration, Feedback</small>
+            </label>
+            <label class="full">
+              Message
+              <textarea name="message" id="message" rows="6" required></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Contact: <a href="mailto:ragavixyz@gmail.com">ragavixyz@gmail.com</a></p>
+      <p>© <span id="year"></span> Ragavi. Built with ❤️ for the Unified Mentor internship.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
